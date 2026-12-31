@@ -1,0 +1,8 @@
+name = "amirrezanahan"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "IOT_DB"
+database_name = "nahan-db"
+database_id = "42cbcd1d-c956-47a7-92dd-fc25faabdeed"
